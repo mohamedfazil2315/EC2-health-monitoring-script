@@ -1,0 +1,15 @@
+==================================================
+EC2 HEALTH MONITORING REPORT
+==================================================
+Hostname : ip-172-31-10-25
+Kernel   : 6.1.0
+Uptime   : up 5 hours
+Date     : Sun Jun 09 2026
+
+CPU Usage: 25%
+Memory Usage: 40%
+Partition / Usage: 55%
+Current Load Average: 0.35
+
+Health Check Completed Successfully
+==================================================
